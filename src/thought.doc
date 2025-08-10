@@ -1,0 +1,11 @@
+Let's go first with the logic and then prolly later with the UI
+first of all there are operations which we have to first write down
+they include :
+1. AC which is denoted as AC
+2. Changing a number to negative given by (+/-)
+3. % it changes the number that precedes it into decimal comparing to 100%
+4. + which is there to add 
+5. - which is there to subtract 
+6. X which is there to multipy 
+7. / which is there to divide 
+8. = which is there to output the result from the operation
